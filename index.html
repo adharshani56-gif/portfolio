@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharshani A | Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background-color: #1f2937;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+        header p {
+            margin-top: 8px;
+            font-size: 16px;
+        }
+        nav {
+            background-color: #111827;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 6px;
+        }
+        h2 {
+            color: #1f2937;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 5px;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .skill-box {
+            background-color: #f9fafb;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        section.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        footer {
+            background-color: #1f2937;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+
+    <script>
+        // Fade-in animation on scroll
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll("section");
+
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            sections.forEach(section => {
+                section.classList.add("hidden");
+                observer.observe(section);
+            });
+        });
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Dharshani A</h1>
+    <p>Aspiring Software Developer | Python | Web Development | AI & ML</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Internship</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an aspiring Software Developer with strong foundational knowledge in Python, web development,
+        and machine learning concepts. I have hands-on experience in building responsive websites and
+        backend logic through academic projects and internships. I am passionate about continuous learning
+        and applying technology to solve real-world problems.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li><strong>B.E. Computer Science</strong> – Dhanalakshmi Srinivasan Engineering College (CGPA: 8.5)</li>
+        <li><strong>HSC (Class 12)</strong> – Zamindar Higher Secondary School (82.4%)</li>
+        <li><strong>SSLC (Class 10)</strong> – Zamindar Higher Secondary School (80.1%)</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-box">
+            <strong>Programming</strong>
+            <p>Python, C, C++</p>
+        </div>
+        <div class="skill-box">
+            <strong>Web Technologies</strong>
+            <p>HTML, CSS, UI/UX Basics</p>
+        </div>
+        <div class="skill-box">
+            <strong>AI & ML</strong>
+            <p>Supervised & Unsupervised Learning</p>
+        </div>
+        <div class="skill-box">
+            <strong>Database</strong>
+            <p>SQL</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <h3>Online Food Ordering Website</h3>
+    <p><strong>Technologies:</strong> HTML, CSS, Python</p>
+    <ul>
+        <li>Developed a responsive food ordering web application</li>
+        <li>Displayed menu items and simulated real-time ordering</li>
+        <li>Implemented backend logic using Python</li>
+    </ul>
+</section>
+
+<section id="experience">
+    <h2>Internship Experience</h2>
+    <p><strong>Web Development Intern</strong> – Code Bind Technology, Chennai (Dec 2024)</p>
+    <ul>
+        <li>Built a complete online food ordering platform</li>
+        <li>Worked on front-end and back-end integration</li>
+        <li>Improved debugging and real-world development skills</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: adharshani56@gmail.com</p>
+    <p>Phone: +91-8838188107</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/dharshani-a-68a876302" target="_blank">linkedin.com/in/dharshani-a-68a876302</a></p>
+    <p>Location: Trichy, Tamil Nadu</p>
+</section>
+
+<footer>
+    <p>© 2025 Dharshani A | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
